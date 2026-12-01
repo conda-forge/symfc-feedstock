@@ -1,6 +1,5 @@
 {% set name = "symfc" %}
-{% set version = "1.8.0" %}
-{% set python_min = "3.10" %}
+{% set version = "1.9.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/symfc-{{ version }}.tar.gz
-  sha256: a71b1c08eafc2970aff35cd03345971a0b3dd4585a9260c778ea826c33ac8ac1
+  sha256: 1d759a2d1b69935f7a3eba8efa52442d5ab4611062c5ff28433fa8a073ecfd88
 
 build:
   noarch: python
